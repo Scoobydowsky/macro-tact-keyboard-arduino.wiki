@@ -1,5 +1,6 @@
 1. Start windows run by pressing WIN key + r
 2. Type "regedit" in run and press "ok"
+
 ![image](https://user-images.githubusercontent.com/25320112/155345221-c3582ac9-be30-4a16-8eb1-ae832ce6da05.png)
 
 3.GO TO - > Computer\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\App Paths if you want to make shortcut works only on yours profile, or go Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths if you want to make shortcut to all users of your computer

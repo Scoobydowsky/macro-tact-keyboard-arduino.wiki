@@ -1,7 +1,7 @@
 1. Start windows run by pressing WIN key + r
 2. Type "regedit" in run and press "ok"
 ![image](https://user-images.githubusercontent.com/25320112/155345221-c3582ac9-be30-4a16-8eb1-ae832ce6da05.png)
-3.GO TO - > COMPUTER\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\App Paths
+3.GO TO - > Computer\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\App Paths if you want to make shortcut works only on yours profile, or go Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths if you want to make shortcut to all users of your computer
 ![image](https://user-images.githubusercontent.com/25320112/155345526-38e55f55-7a87-42bd-9f54-249c911bbf1a.png)
 4.Create new key and name him what you like to call app in my situation i called him eagle for Autodesk Eagle
 ![image](https://user-images.githubusercontent.com/25320112/155345864-3a79c0b5-a9d4-4c61-b5c3-d147d36a85f1.png)

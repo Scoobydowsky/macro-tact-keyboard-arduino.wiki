@@ -1,0 +1,58 @@
+1. Download my repo or write yourself that
+
+
+2. If you download my repo switch only pin what you using to check tact switch status and app name
+{{{
+ while (digitalRead(YOUR_PIN HERE) == LOW) {
+    Keyboard.press(KEY_LEFT_GUI);
+    Keyboard.press('r');delay(100);
+    Keyboard.release(KEY_LEFT_GUI);
+    Keyboard.release('r');delay(100);
+    Keyboard.println("YOUR_APP");
+  }
+}}}
+Do not forget also switch or add pin in {{{void setup()}}}
+
+{{{ pinMode(2, INPUT_PULLUP);}}}
+
+3.If you like to write own code 
+
+3.1. Include libraries
+{{{
+#include <Keyboard.h>
+#include <KeyboardLayout.h>
+}}} 
+3.2 Init pin and keyboard in {{{void setup()}}}
+
+{{{
+void setup() {
+  pinMode(2, INPUT_PULLUP);
+  Keyboard.begin();
+}
+}}}
+
+in my example i am using pin 2
+
+3.3 write code in {{{void loop()}}}
+
+* create loop for check switch status (low -> pushed / High -> unpushed)
+{{{
+while (digitalRead(2) == LOW) {}
+}}}
+* run keyboard shortcut [WIN] + [R]
+{{{
+Keyboard.press(KEY_LEFT_GUI); 
+Keyboard.press('r');delay(100);
+}}}
+
+set{{{delay(x)}}} to x>=100 in other way your computer may not recognize a hotkey pressed
+* simulate the release of the keys
+{{{
+Keyboard.release(KEY_LEFT_GUI);
+Keyboard.release('r');delay(100);
+}}}
+
+* type your app registry shortcut in {{{keyboard.println(" ")}}}
+{{{
+    Keyboard.println("eagle");
+}}}

@@ -15,7 +15,7 @@
 
 7. You should have something like me
 
-![image](https://user-images.githubusercontent.com/25320112/155347168-e7e22308-9bfa-45bd-a3f4-a34f89ab2ead.png)
+![image](https://user-images.githubusercontent.com/25320112/155348433-abf83efc-8bb1-450c-860f-3640b469b2f2.png)
 
 8.After this close regedit and check it works.
 

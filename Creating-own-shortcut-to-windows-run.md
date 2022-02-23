@@ -8,6 +8,7 @@
 ![image](https://user-images.githubusercontent.com/25320112/155345864-3a79c0b5-a9d4-4c61-b5c3-d147d36a85f1.png)
 5.In (default) add path to exe file in my situation is C:\EAGLE 9.5.2\eagle.exe
 ![image](https://user-images.githubusercontent.com/25320112/155347675-452cc024-9bd9-4f58-8b05-39e113d4938c.png)
+
 6.Add new string called "Path" and add path to app folder in my situation is C:\EAGLE 9.5.2
 ![image](https://user-images.githubusercontent.com/25320112/155347084-5678b565-7661-4fe8-88cc-9218605e7ded.png)
 7. You should have something like me

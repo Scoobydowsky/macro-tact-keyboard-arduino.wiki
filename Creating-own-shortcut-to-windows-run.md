@@ -6,7 +6,7 @@
 4.Create new key and name him what you like to call app in my situation i called him eagle for Autodesk Eagle
 ![image](https://user-images.githubusercontent.com/25320112/155345864-3a79c0b5-a9d4-4c61-b5c3-d147d36a85f1.png)
 5.In (default) add path to exe file in my situation is C:\EAGLE 9.5.2\eagle.exe
-![image](https://user-images.githubusercontent.com/25320112/155346374-6e25e38c-ff66-478e-a735-a8f4c58da3a6.png)
+![image](https://user-images.githubusercontent.com/25320112/155347547-992d8e76-4103-493a-a326-79c85b4bebf2.png)
 6.Add new string called "Path" and add path to app folder in my situation is C:\EAGLE 9.5.2
 ![image](https://user-images.githubusercontent.com/25320112/155347084-5678b565-7661-4fe8-88cc-9218605e7ded.png)
 7. You should have something like me

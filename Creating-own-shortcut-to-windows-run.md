@@ -10,10 +10,15 @@
 ![image](https://user-images.githubusercontent.com/25320112/155347675-452cc024-9bd9-4f58-8b05-39e113d4938c.png)
 
 6.Add new string called "Path" and add path to app folder in my situation is C:\EAGLE 9.5.2
+
 ![image](https://user-images.githubusercontent.com/25320112/155347084-5678b565-7661-4fe8-88cc-9218605e7ded.png)
+
 7. You should have something like me
+
 ![image](https://user-images.githubusercontent.com/25320112/155347168-e7e22308-9bfa-45bd-a3f4-a34f89ab2ead.png)
+
 8.After this close regedit and check it works.
+
 ![image](https://user-images.githubusercontent.com/25320112/155347333-ddd82b35-d92e-409c-87a5-4f44f6c57330.png)
 
 

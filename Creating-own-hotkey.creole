@@ -1,4 +1,5 @@
 In this case we write hotkey [ctrl]+[alt]+[delete] to tact switch what is in pin 3 of my arduino
+
 If you want create other hotkey that should be useful:[[https://www.arduino.cc/reference/en/language/functions/usb/keyboard/keyboardmodifiers/|]]
 
 1. Include libraries
